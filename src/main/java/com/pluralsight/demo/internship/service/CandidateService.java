@@ -44,4 +44,12 @@ public class CandidateService {
     public void deleteCandidate(Long id) {
         candidateRepository.deleteById(id);
     }
+
+    public List<Candidate> searchByName(String name) {
+        return candidateRepository.findByNameContainingIgnoreCase(name);
+    }
+
+    public List<Candidate> searchByEmail(String email) {
+        return candidateRepository.findByEmailContainingIgnoreCase(email);
+    }
 }
