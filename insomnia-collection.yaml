@@ -1,0 +1,366 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Demo Backend
+meta:
+  id: wrk_4b27f11a2855453e80c65ed4b58ffb7b
+  created: 1797443553817
+  modified: 1797443553817
+  description: ""
+collection:
+  - url: http://localhost:8080/api/candidates
+    name: Candidates
+    meta:
+      id: req_e74d67d7731f40f299042863119c2c3f
+      created: 1797443569611
+      modified: 1797443683504
+      isPrivate: false
+      description: ""
+      sortKey: -1797443569611
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates
+    name: Get all candidates
+    meta:
+      id: req_1cd4b9a1a927452d85e39eecbad3cf86
+      created: 1797443693407
+      modified: 1797443705969
+      isPrivate: false
+      description: ""
+      sortKey: -1797443693407
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/internships
+    name: Get all internships
+    meta:
+      id: req_c1c3a2ee386f44ed801db59b8e23b5b3
+      created: 1797443722959
+      modified: 1797443737212
+      isPrivate: false
+      description: ""
+      sortKey: -1797443722959
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates
+    name: Add test candidate
+    meta:
+      id: req_3da09b787ef14d1387a9829ef5ab9dd2
+      created: 1797529565911
+      modified: 1797529868864
+      isPrivate: false
+      description: ""
+      sortKey: -1797529565911
+    method: POST
+    body:
+      mimeType: application/json
+      text: >
+        { "name": "Test Person", "email": "test@example.com", "fieldOfStudy":
+        "Biology" }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates
+    name: Add test candidate again
+    meta:
+      id: req_77203b69da694fc0a85bc9b08dc13ca6
+      created: 1797529759469
+      modified: 1797529876404
+      isPrivate: false
+      description: ""
+      sortKey: -1797529665810.5
+    method: POST
+    body:
+      mimeType: application/json
+      text: >
+        { "name": "Test Person", "email": "test@example.com", "fieldOfStudy":
+        "Biology" }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates
+    name: Add TEST uppercase
+    meta:
+      id: req_e2c3f37a9d0941848a163f82de81cdbf
+      created: 1797529765710
+      modified: 1797529905482
+      isPrivate: false
+      description: ""
+      sortKey: -1797529765710
+    method: POST
+    body:
+      mimeType: application/json
+      text: '{ "name": "Test Person", "email": "TEST@EXAMPLE.COM", "fieldOfStudy":
+        "Biology" }'
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates
+    name: Add jan's email
+    meta:
+      id: req_fe16147f55334c81a6d53de73144ff1f
+      created: 1797529917544
+      modified: 1797529932126
+      isPrivate: false
+      description: ""
+      sortKey: -1797529765810
+    method: POST
+    body:
+      mimeType: application/json
+      text: >
+        { "name": "Test Person", "email": "jan@example.com", "fieldOfStudy":
+        "Biology" }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates
+    name: Get all candidates again
+    meta:
+      id: req_849936215e1f420190336e42c4422e61
+      created: 1797529954249
+      modified: 1797530154663
+      isPrivate: false
+      description: ""
+      sortKey: -1797529954249
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates/4
+    name: Update test with jan's email
+    meta:
+      id: req_c3b59a1b49f24cf2aba8f198c7bbf83c
+      created: 1797529998040
+      modified: 1797530079052
+      isPrivate: false
+      description: ""
+      sortKey: -1797529954349
+    method: PUT
+    body:
+      mimeType: application/json
+      text: '{ "name": "Test Person", "email": "jan@example.com", "fieldOfStudy":
+        "Biology" }'
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates/4
+    name: Delete test candidate
+    meta:
+      id: req_c652cd3317f648279797df49c1bf2cd7
+      created: 1797530104549
+      modified: 1797530120428
+      isPrivate: false
+      description: ""
+      sortKey: -1797529954449
+    method: DELETE
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates/search/name/jan
+    name: Search name jan
+    meta:
+      id: req_112a7ebad646494dac34003db201c8c3
+      created: 1797530178661
+      modified: 1797530187333
+      isPrivate: false
+      description: ""
+      sortKey: -1797529954549
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates/search/name/jan
+    name: Search name JAN
+    meta:
+      id: req_8283d9b2ac5f461e94e74b5745120840
+      created: 1797530203231
+      modified: 1797530203231
+      isPrivate: false
+      description: ""
+      sortKey: -1797529954499
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates/search/name/van
+    name: Search name van
+    meta:
+      id: req_fa7096c1c55d49ad92180fc90585f7bf
+      created: 1797539391257
+      modified: 1797539448890
+      isPrivate: false
+      description: ""
+      sortKey: -1797539391257
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates/search/name/zzz
+    name: Search name zzz
+    meta:
+      id: req_1dfd3b85bf88465f89a149f2a3a1b7a1
+      created: 1797539473565
+      modified: 1797539485435
+      isPrivate: false
+      description: ""
+      sortKey: -1797539391357
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates/1
+    name: Get candidate 1
+    meta:
+      id: req_8f4d50151a8d47b881f872bbb16fc256
+      created: 1797539515678
+      modified: 1797539526319
+      isPrivate: false
+      description: ""
+      sortKey: -1797539391457
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates/search/email/jan@example.com
+    name: Search email full
+    meta:
+      id: req_930dbb0cf8c8411d870bfd80af67579e
+      created: 1797539552194
+      modified: 1797539651551
+      isPrivate: false
+      description: ""
+      sortKey: -1797539391507
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/candidates/search/email/example
+    name: Search email part
+    meta:
+      id: req_2d7d663d638f4495a6e270a8a43cbad2
+      created: 1797539647110
+      modified: 1797539667159
+      isPrivate: false
+      description: ""
+      sortKey: -1797539391557
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_7a479f738fbbd49f776195a26d68e916d11a3698
+    created: 1797443553871
+    modified: 1797443553871
+environments:
+  name: Base Environment
+  meta:
+    id: env_7a479f738fbbd49f776195a26d68e916d11a3698
+    created: 1797443553824
+    modified: 1797443553824
+    isPrivate: false
